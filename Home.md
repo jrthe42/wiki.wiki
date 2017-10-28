@@ -1,1 +1,1 @@
-Welcome to the JR's wiki!
+Welcome to JR's wiki!
